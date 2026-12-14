@@ -1,0 +1,6 @@
+{
+  "name": "Booyah Arena",
+  "description": "Free Fire esports tournament app featuring player signup and login, Battle Royale (20/48 slots), Clash Squad (1v1/2v2/3v3/4v4), Lone Wolf (1v1/2v2), and Survival matches with entry fees and prize pools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

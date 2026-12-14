@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Booyah Arena</string>
+    <string name="tagline">Free Fire Esports &amp; Custom Rooms</string>
+    <string name="login_tab">Login</string>
+    <string name="signup_tab">Sign Up</string>
+    <string name="label_ff_game_name">Free Fire Game Name (IGN)</string>
+    <string name="label_username">Username</string>
+    <string name="label_phone_number">Phone Number</string>
+    <string name="label_password">Password</string>
+    <string name="btn_login">Login to Arena</string>
+    <string name="btn_signup">Create Player Account</string>
+    <string name="nav_tournaments">Matches</string>
+    <string name="nav_my_matches">My Slots</string>
+    <string name="nav_profile">Profile</string>
+    <string name="entry_fee_label">Entry Fee</string>
+    <string name="winning_prize_label">Winning Prize</string>
+    <string name="join_match_cta">Join Match</string>
+    <string name="joined_badge">Joined</string>
+    <string name="leave_match_cta">Leave &amp; Refund</string>
+    <string name="logout_cta">Log Out</string>
+</resources>
